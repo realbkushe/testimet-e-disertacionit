@@ -52,7 +52,7 @@ npm run demonstrim
 
 Demonstrimi ndjek skenarët e plotë, si hapja dhe vendimmarrja për një transferim. Benchmark-u mat operacione të veçanta, si koha e konfirmimit të një kërkese që është përgatitur më parë. Përmbledhja e demonstrimit ruhet në `summary/demonstrim.csv`.
 
-## 3. Ku gjenden rezultatet
+## 3. Ku gjenden rezultatet?
 
 Në fund të ekzekutimit, terminali shfaq shtegun e dosjes së provës. Si parazgjedhje, çdo ekzekutim merr një dosje të re brenda `rezultate/`.
 
