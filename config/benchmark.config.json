@@ -1,0 +1,25 @@
+{
+  "seed": 20250415,
+  "warmupOperations": 100,
+  "measuredOperations": 1000,
+  "concurrency": [
+    1,
+    5,
+    10,
+    25
+  ],
+  "repetitions": 5,
+  "timeoutMs": 30000,
+  "resourceSampleMs": 500,
+  "profiles": [
+    "write",
+    "read",
+    "mixed"
+  ],
+  "targets": [
+    "al-delivery",
+    "beetraceability",
+    "e-prescription"
+  ],
+  "networkConfig": "config/networks.json"
+}

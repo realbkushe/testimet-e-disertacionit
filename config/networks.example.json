@@ -1,0 +1,37 @@
+{
+  "al-delivery": {
+    "rpc": "http://127.0.0.1:8545",
+    "actorRegistryAddress": "",
+    "productCatalogAddress": "",
+    "inventoryLedgerAddress": "",
+    "deliveryWorkflowAddress": "",
+    "deliveryHistoryAddress": "",
+    "businesses": [],
+    "productId": ""
+  },
+  "beetraceability": {
+    "protocol": "thor",
+    "rpc": "http://127.0.0.1:8669",
+    "genesisId": "",
+    "keysEnv": ["BT_PRODUCER_KEY", "BT_SOURCE_KEY", "BT_SELLER_KEY"],
+    "ApiaryRegistry": "",
+    "HiveDataLedger": "",
+    "BatchRegistry": "",
+    "ProductTraceability": "",
+    "TraceabilityInspector": "",
+    "producer": "",
+    "source": "",
+    "seller": "",
+    "hiveId": "",
+    "sourceId": ""
+  },
+  "e-prescription": {
+    "users": {
+      "doctor": "doctor",
+      "pharmacist": "pharmacist",
+      "depot": "depot",
+      "admin": "admin",
+      "auditor": "auditor"
+    }
+  }
+}
