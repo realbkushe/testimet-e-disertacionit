@@ -1,0 +1,38 @@
+{
+  "name": "disertacion-dlt-benchmark",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Benchmark i riprodhueshem per AL-Delivery, BeeTraceability dhe rrjedhen e recetes elektronike.",
+  "scripts": {
+    "doctor": "node runner/doctor.js",
+    "benchmark": "node runner/cli.js",
+    "benchmark:full": "bash benchmark-i-plote.sh",
+    "benchmark:ad": "node runner/cli.js --target al-delivery",
+    "benchmark:bt": "node runner/cli.js --target beetraceability",
+    "benchmark:re": "node runner/cli.js --target e-prescription",
+    "test": "node --test test/*.test.js",
+    "figurat": "python figurat/gjenero.py",
+    "setup:prototipet": "node runner/setup-prototipet.js",
+    "prove": "node runner/cli.js --environment local --operations 20 --warmup 4 --concurrency 1,5 --repetitions 1",
+    "demonstrim": "node runner/cli.js --environment local --demonstrate",
+    "prepare:reference": "node runner/prepare-reference.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@fast-csv/format": "5.0.8",
+    "@grpc/grpc-js": "1.14.7",
+    "@hyperledger/fabric-gateway": "1.11.0",
+    "@vechain/sdk-core": "2.1.0",
+    "@vechain/sdk-network": "2.1.0",
+    "cli-progress": "3.12.0",
+    "commander": "12.1.0",
+    "dotenv": "16.6.1",
+    "ethers": "6.17.0",
+    "hdr-histogram-js": "3.0.1",
+    "p-limit": "6.2.0",
+    "systeminformation": "5.33.28"
+  }
+}
